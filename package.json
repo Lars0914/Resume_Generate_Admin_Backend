@@ -1,0 +1,19 @@
+{
+  "name": "resume-generate-backend",
+  "version": "1.0.0",
+  "description": "Auth API for Resume Generator (Vercel + MongoDB)",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "inspect-users": "node scripts/inspect-users.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.7",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.15.0"
+  },
+  "devDependencies": {
+    "vercel": "^41.7.0"
+  }
+}
